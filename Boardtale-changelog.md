@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 7 may 2023
+  * Fix for timeline showing user ids instead of user names
 * 6 May 2023
   * The launch ;) 
   * Timeline of last played games of all registered users
