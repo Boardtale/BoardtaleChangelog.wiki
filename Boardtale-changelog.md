@@ -1,0 +1,8 @@
+[Boardtale page](https://boardtale.com)
+
+* 6 May 2023
+  * The launch ;) 
+  * Timeline of last played games of all registered users
+  * Friends and follow lists. Add friend to mark them in your game record - it will add the game to their data also
+  * Possibility to register Marvel Champions LCG game with details like, what scenario, modular set, difficulty setting, with whom you played etc
+  * Game request page - if you have a game that you really want to see in Boardtale, put it there. I will try to implement them asap
