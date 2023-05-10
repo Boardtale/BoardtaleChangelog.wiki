@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 10 May 2023
+  * Navigation on the page is now usable for small resolutions! (Specific views are still in progress)
 * 7 may 2023
   * Fix for timeline showing user ids instead of user names
 * 6 May 2023
