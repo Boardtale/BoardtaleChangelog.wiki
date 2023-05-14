@@ -1,7 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
 May 2023:
-- Fully responsive UI - no matter of device you are using, you should be able to use the page (DELIVERED)
+- Fully responsive UI - no matter of device you are using, you should be able to use the page (delivered - 14th May)
 - Share game on FB
 - Basic Marvel Champions LCG record input and current would be advanced
 - Marvel Champions LCG campaign support
