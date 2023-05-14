@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 14 May 2023
+  * Fixed missing 'add friend' form in Friends page
 * 13 May 2023
   * Timeline is also usable from mobile/tablet resolutions
 * 10 May 2023
