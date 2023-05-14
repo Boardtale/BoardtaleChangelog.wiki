@@ -1,7 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
 * 14 May 2023
-  * Added Cable, Domino, Psylocke and Angel as heroes
+  * Added to Marvel Champions LCG four heroes: Cable, Domino, Psylocke and Angel.
   * Fixed missing 'add friend' form in Friends page
   * Marvel Champions LCG records should also be easier to use from mobile resolutions.  
 * 13 May 2023
