@@ -2,6 +2,7 @@
 
 * 14 May 2023
   * Fixed missing 'add friend' form in Friends page
+  * Marvel Champions LCG records should also be easier to use from mobile resolutions.  
 * 13 May 2023
   * Timeline is also usable from mobile/tablet resolutions
 * 10 May 2023
