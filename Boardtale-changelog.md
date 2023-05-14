@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 13 May 2023
+  * Timeline is also usable from mobile/tablet resolutions
 * 10 May 2023
   * Navigation on the page is now usable for small resolutions! (Specific views are still in progress)
 * 7 may 2023
