@@ -1,5 +1,8 @@
 [Boardtale page](https://boardtale.com)
 
+* 18 May 2023
+  * Basic and advanced option for recording Marvel Champions LCG games
+  * It is possible to share game link via FB and click on game in timeline to see detailed view.
 * 14 May 2023
   * Added to Marvel Champions LCG four heroes: Cable, Domino, Psylocke and Angel.
   * Fixed missing 'add friend' form in Friends page
