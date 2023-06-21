@@ -1,5 +1,9 @@
 [Boardtale page](https://boardtale.com)
 
+* 21 June 2023
+  * Removed 'eliminated' from Marvel Champions heroes gameplay records (I don't find this flag any longer needed. Simplifying the view)
+* 20 June 2023
+  * Removed campaign flag from Marvel Champions gameplay records (It's gonna be auto filled once campaign guide is done)
 * 18 May 2023
   * Basic and advanced option for recording Marvel Champions LCG games
   * It is possible to share game link via FB and click on game in timeline to see detailed view.
