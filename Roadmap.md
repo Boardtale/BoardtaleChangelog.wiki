@@ -1,7 +1,5 @@
 [Boardtale page](https://boardtale.com)
 
-June 2023:
-
 July 2023:
 - Marvel Champions LCG campaigns support
 - Like button and counter on records
