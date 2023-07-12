@@ -1,23 +1,18 @@
 [Boardtale page](https://boardtale.com)
 
 June 2023:
-- Marvel Champions LCG campaign support (Rise of the Red Skull)
 
 July 2023:
-- Marvel Champions LCG campaign support (The rest of campaigns)
+- Marvel Champions LCG campaigns support
 - Like button and counter on records
-- Marvel Champions LCG nemesis as modular sets
 - More Marvel Champions LCG personal statistics
 - Very basic view of global statistics for MC LCG
 
 August 2023:
-- Lord of the Rings LCG - initial page for recording game
+- Witcher: Old World
 
 September 2023:
-- Lord of the Rings LCG - personal stats and basic global stats
+- Lord of the Rings LCG
 
 October 2023:
-- Arkham Horror LCG - initial page for recording game
-
-November 2023:
-- Arkham Horror LCG - personal stats and basic global stats
+- Arkham Horror LCG
