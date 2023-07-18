@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 18 July 2023
+  * Implemented Marvel Champions LCG first campaign helper (Rise of Red Skull)
 * 21 June 2023
   * Removed 'eliminated' from Marvel Champions heroes gameplay records (I don't find this flag any longer needed. Simplifying the view)
 * 20 June 2023
