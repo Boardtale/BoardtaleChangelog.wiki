@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 1 August 2023
+  * Roll (like) button under posts
 * 18 July 2023
   * Implemented Marvel Champions LCG first campaign helper (Rise of Red Skull)
 * 21 June 2023
