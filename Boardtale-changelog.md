@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 2 August 2023
+  * Addex to Marvel Champions X-23 hero and Next Evo known scenarios and modular sets (as of today)
 * 1 August 2023
   * Roll (like) button under posts
 * 18 July 2023
