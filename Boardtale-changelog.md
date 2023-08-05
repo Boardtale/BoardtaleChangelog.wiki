@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 4 August 2023
+  * Addex to Marvel Champions The Galaxy's Most Wanted campaign helper
 * 2 August 2023
   * Addex to Marvel Champions X-23 hero and Next Evo known scenarios and modular sets (as of today)
 * 1 August 2023
