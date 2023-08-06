@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 6 August 2023
+  * Addex to Marvel Champions Sinister Motives campaign helper
 * 5 August 2023
   * Addex to Marvel Champions The Mad Titan's Shadow campaign helper
 * 4 August 2023
