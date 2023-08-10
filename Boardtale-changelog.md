@@ -1,6 +1,6 @@
 [Boardtale page](https://boardtale.com)
 
-* 9 August 2023
+* 10 August 2023
   * Addex to Marvel Champions MojoMania campaign helper
 * 8 August 2023
   * Addex to Marvel Champions Mutant Genesis campaign helper
