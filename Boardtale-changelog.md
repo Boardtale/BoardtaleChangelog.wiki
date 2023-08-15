@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 15 August 2023
+  * Added to Marvel Champions Past Plays view - now you can check all your past games
 * 10 August 2023
   * Addex to Marvel Champions MojoMania campaign helper
 * 8 August 2023
