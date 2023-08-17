@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 17 August 2023
+  * Added to Marvel Champions Personal Stats - you can check your win ratio with heroes, scenarios and modular sets
 * 15 August 2023
   * Added to Marvel Champions Past Plays view - now you can check all your past games
 * 10 August 2023
