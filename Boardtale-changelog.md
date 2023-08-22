@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 22 August 2023
+  * Added comparison to global stats by whole community - for MCLCG
 * 20 August 2023
   * Added to Marvel Champions NeXt Evolution campaign helper
 * 17 August 2023
