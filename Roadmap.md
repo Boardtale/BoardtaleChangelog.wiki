@@ -2,11 +2,11 @@
 
 August 2023:
 - Very basic view of global statistics for MC LCG
-- Witcher: Old World
 - Arkham Horror LCG
 
 September 2023:
 - Lord of the Rings LCG
+- Witcher: Old World
 
 October 2023:
 - More personal statistics for different games
