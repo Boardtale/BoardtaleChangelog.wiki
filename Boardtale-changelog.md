@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 20 August 2023
+  * Added to Marvel Champions NeXt Evolution campaign helper
 * 17 August 2023
   * Added to Marvel Champions Personal Stats - you can check your win ratio with heroes, scenarios and modular sets
 * 15 August 2023
