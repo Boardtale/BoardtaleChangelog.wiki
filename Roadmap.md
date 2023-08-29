@@ -1,7 +1,5 @@
 [Boardtale page](https://boardtale.com)
 
-August 2023:
-
 September 2023:
 - Very basic view of global statistics for MC LCG
 - Arkham Horror LCG
