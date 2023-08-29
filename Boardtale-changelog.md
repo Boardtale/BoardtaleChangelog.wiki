@@ -1,5 +1,9 @@
 [Boardtale page](https://boardtale.com)
 
+* 24 August 2023
+  * Added possibility to generate hero vs scenario that you haven't played in MCLCG
+* 23 August 2023
+  * Added completion matrix (hero vs scenario) for MCLCG
 * 22 August 2023
   * Added comparison to global stats by whole community - for MCLCG
 * 20 August 2023
