@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 04 September 2023
+  * Added to Marvel Champions Global Stats - you can check your win ratio with heroes, scenarios and modular sets
 * 24 August 2023
   * Added possibility to generate hero vs scenario that you haven't played in MCLCG
 * 23 August 2023
