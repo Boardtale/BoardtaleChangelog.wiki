@@ -2,6 +2,8 @@
 
 * 14 September 2023
   * Improved Marvel Champions LCG scenario generator. You can pick for what hero, only not played or only not won combinations
+* 13 September 2023
+  * Basic Arkham Horror LCG input (not yet listed anywhere, but very draft version of possibility to set game)
 * 04 September 2023
   * Added to Marvel Champions Global Stats - you can check your win ratio with heroes, scenarios and modular sets
 * 24 August 2023
