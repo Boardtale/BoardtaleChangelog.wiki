@@ -14,3 +14,4 @@ November 2023:
 
 December 2023:
 - Customizable game entry field visibility. Also some generic ones like how you liked your game, how long it take to play it, used house rules
+- Heroes of Might and Magic 3
