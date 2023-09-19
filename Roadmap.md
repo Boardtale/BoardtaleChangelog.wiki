@@ -11,3 +11,6 @@ October 2023:
 November 2023:
 - More personal statistics for different games
 - Generic game stats
+
+December 2023:
+- Customizable game entry field visibility. Also some generic ones like how you liked your game, how long it take to play it, used house rules
