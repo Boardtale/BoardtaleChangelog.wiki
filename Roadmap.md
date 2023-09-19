@@ -19,3 +19,4 @@ December 2023:
 January 2024:
 - Comments (candidate to add earlier)
 - Player preview profiles and some privacy option - other ppl will be able to see how many games you played and what games - with option to disable that obviously :) 
+- More games
