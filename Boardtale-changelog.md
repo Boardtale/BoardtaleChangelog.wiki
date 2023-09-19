@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 18 September 2023
+  * Arkham Horror LCG finally have view of past plays
 * 14 September 2023
   * Improved Marvel Champions LCG scenario generator. You can pick for what hero, only not played or only not won combinations
 * 13 September 2023
