@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 21 September 2023
+  * Arkham Horror LCG added personal stats for investigators and scenarios. Also added two more campaigns: Circle Undone and Dream-Eaters
 * 19 September 2023
   * Arkham Horror LCG added Carcosa and Forgotten Age. Also basic charts to see personal most popular classes, investigators, scenarios and campaigns
 * 18 September 2023
