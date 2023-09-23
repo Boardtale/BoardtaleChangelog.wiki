@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 23 September 2023
+  * Arkham Horror LCG added global stats for investigators and scenarios. Added rest of standalones and rest of campaigns.
 * 21 September 2023
   * Arkham Horror LCG added personal stats for investigators and scenarios. Also added two more campaigns: Circle Undone and Dream-Eaters
 * 19 September 2023
