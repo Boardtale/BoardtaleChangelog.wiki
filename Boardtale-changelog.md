@@ -1,5 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
+* 24 September 2023
+  * Arkham Horror LCG added game generator. generate unique scenario or campaign, based on your previous playthroughts
 * 23 September 2023
   * Arkham Horror LCG added global stats for investigators and scenarios. Added rest of standalones and rest of campaigns.
 * 21 September 2023
