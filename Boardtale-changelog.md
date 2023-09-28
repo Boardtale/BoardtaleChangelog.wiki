@@ -1,7 +1,7 @@
 [Boardtale page](https://boardtale.com)
 
 * 28 September 2023
-  * Some fixes. Scenario generator should not break opening dashboards if you got logged out. MojoMania for MCLCG have proper modular sets in scenario generator.
+  * Some fixes. Scenario generator should not break opening dashboards if you got logged out. MojoMania for MCLCG has proper modular sets in scenario generator.
 * 24 September 2023
   * Arkham Horror LCG added game generator. generate unique scenario or campaign, based on your previous playthroughts
 * 23 September 2023
