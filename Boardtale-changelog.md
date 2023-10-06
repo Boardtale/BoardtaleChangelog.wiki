@@ -1,5 +1,12 @@
 [Boardtale page](https://boardtale.com)
 
+* 5 October 2023
+  * AHLCG: multiple resolutions possible for scenarios (where it happens)
+  * AHLCG and MLCG: personal stats and completion matrix are by default (you can uncheck it) filtered by your collection
+  * New /hello page for just joined boardtalers and added more social links around the app
+* 2 October 2023
+  * MCLCG: Now you know what pack is hero if it's from big pack. Needed for Spider-Men
+  * AHLCG: fixed request error if no gameplay recorded
 * 28 September 2023
   * Some fixes. Scenario generator should not break opening dashboards if you got logged out. MojoMania for MCLCG has proper modular sets in scenario generator.
 * 24 September 2023
